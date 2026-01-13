@@ -10,7 +10,7 @@ This wiki to intended to journal the technical aspects of the assignments and re
 
 ## Weekly Journals
 
-- [Week 01: ]()
+- [Week 01: Initial Configuration](https://github.com/Skirmigle/SYS-265-System-Admin.-Network-Services-II-Tech-Journal/wiki/Week-1:-Initial-Configuration)
 - [Week 02: ]()
 - [Week 03: ]()
 - [Week 04: ]()
