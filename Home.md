@@ -1,0 +1,27 @@
+## Nicholas Robertsons SYS-265 Wiki
+
+This wiki to intended to journal the technical aspects of the assignments and research performed during the SYS-265-01 course of Champlain college. The journal entries will be sorted by week and will often cover a specific assignment of that week with the details of the technical approaches used to complete or remediate the assignment.
+
+## Nicholas Robertson
+
+- [About](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/About)
+- [Linkedin](https://www.linkedin.com/in/nicholas-robertson-826899380/)
+- [email](mailto:nicholas.robertson@mymail.champlain.edu)
+
+## Weekly Journals
+
+- [Week 01: ]()
+- [Week 02: ]()
+- [Week 03: ]()
+- [Week 04: ]()
+- [Week 05: ]()
+- [Week 06: ]()
+- [Week 07: ]()
+- [Week 08: ]()
+- [Week 09: ]()
+- [Week 10: ]()
+- [Week 11: ]()
+- [Week 12: ]()
+- [Week 13: ]()
+- [Week 14: ]()
+- [Week 15: ]()
