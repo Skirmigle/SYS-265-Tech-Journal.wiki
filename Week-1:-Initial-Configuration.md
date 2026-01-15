@@ -1,22 +1,17 @@
 ## Summary:
 
+This week revolved largely around the configuring of our initial virtual machines. this involved setting up a firewall and two windows devices as well as a DNS Server.
 
 
 ## Assignments:
 
-### Pre-Lab 1
+### Lab00
 
-
-
-### Lab 1
-
-
+This lab required the configuration of some of our initial machines (wks01, ad01, and mgmt01). This involved setting up 2 windows devices and a firewall as well as a DNS server. This was largely setup for future labs.
 
 ## Research References:
 
-- [Digital Citizen](https://www.digitalcitizen.life/change-ip-address-windows/): This source provided valuable information on how to set an IPv4 address for an ethernet adapter, while it did not provide the exact fix I was looking for it pointed me well in the direction of what I needed to do and provided enough insight for me to figure it out.
-- [GeekForGeeks](https://www.geeksforgeeks.org/techtips/how-to-use-the-tracert-traceroute-command-in-windows/): This source provided insight on the syntax of the `tracert` command.
-- [pfsense](https://www.pfsense.org/our-services/): This source provides information on the functions and mission statement of the pfsense software.
+- No Research References
 
 ## Important concepts and tools:
 
