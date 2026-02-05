@@ -5,13 +5,13 @@ This week Saw the creation of a DHCP Server for our domains; I personally chose 
 
 ## Assignments:
 
-### DHCP
+### DHCP:
 
+For this assignment we created a DHCP server or our choice, I chose to create is via PFsense. The dhcp server is currently assigning the addresses of of the mgmt and wks devices.
 
+### Network Monitoring:
 
-### Network Monitoring
-
-
+For this assignment we installed snmp on several of the devices (nmon, web, and mgmt) to allow for network monitoring. This involved figuring out how to download, configure, and run the software.
 
 ## Research References:
 
