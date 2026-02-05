@@ -1,6 +1,6 @@
 ## Summary:
 
-This week Saw the creation of a DHCP Server for our domains; I personally chose to do this through PFsense. Additionally, we configured the rest of the devices on the network (nmon and web) and dowloaded snmp netwrok monitor on the ad, nmon, and web machines.
+This week Saw the creation of a DHCP Server for our domains; I personally chose to do this through PFsense. Additionally, we configured the rest of the devices on the network (nmon and web) and downloaded SNMP network monitor on the ad, nmon, and web machines.
 
 
 ## Assignments:
