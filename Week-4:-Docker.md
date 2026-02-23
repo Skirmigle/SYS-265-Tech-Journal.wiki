@@ -10,7 +10,7 @@ This assignment required us to install, configure, and use both docker and docke
 
 ### Docker Project:
 
-This project required us to make our own custom docker application, I personally made a todo list which allowed you to make, edit, mark, and delete todo notes. This involved coding in python, yaml, and sql as well as file manipulation to ensure that the projects part work ceremoniously. Additionally, the applications that we made all have a github page containing the software and how to download it. Her is mine (Docker-Project-SYS-265)[https://github.com/Skirmigle/Docker-Project-SYS-265]
+This project required us to make our own custom docker application, I personally made a todo list which allowed you to make, edit, mark, and delete todo notes. This involved coding in python, yaml, and sql as well as file manipulation to ensure that the projects part work ceremoniously. Additionally, the applications that we made all have a github page containing the software and how to download it. Her is mine [Docker-Project-SYS-265](https://github.com/Skirmigle/Docker-Project-SYS-265)
 
 ## Research References:
 
