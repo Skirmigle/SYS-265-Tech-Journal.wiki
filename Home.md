@@ -14,7 +14,7 @@ This wiki to intended to journal the technical aspects of the assignments and re
 - [Week 02: DHCP + Network Monitoring](https://github.com/Skirmigle/SYS-265-System-Admin.-Network-Services-II-Tech-Journal/wiki/Week-2:-DHCP---Network-Monitoring)
 - [Week 03: Network Monitoring Project](https://github.com/Skirmigle/SYS-265-System-Admin.-Network-Services-II-Tech-Journal/wiki/Week-3:-Network-Monitoring-Project)
 - [Week 04: Docker](https://github.com/Skirmigle/SYS-265-System-Admin.-Network-Services-II-Tech-Journal/wiki/Week-4:-Docker)
-- [Week 05: ]()
+- [Week 05: Git & SSH ](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-5:-Git-&-SSH)
 - [Week 06: ]()
 - [Week 07: ]()
 - [Week 08: ]()
