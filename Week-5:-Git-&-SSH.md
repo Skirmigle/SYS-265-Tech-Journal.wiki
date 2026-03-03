@@ -10,7 +10,7 @@ This assignment required us to create a GitHub and use it to create a software w
 
 ## Research References:
 
-- GitHub documentation: https://docs.github.com/en. This documentation provides significant insight into how to navigate and manage a git repository.
+- GitHub documentation: This documentation provides significant insight into how to navigate and manage a git repository.
 
 ## Important concepts and tools:
 
@@ -25,3 +25,5 @@ This assignment required us to create a GitHub and use it to create a software w
 ProxMox: https://prox01.cyber.local
 
 ViewPortal: https://viewportal.champlain.edu/portal/webclient/#/desktop
+
+- GitHub documentation: https://docs.github.com/en
