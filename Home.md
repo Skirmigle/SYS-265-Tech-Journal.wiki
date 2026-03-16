@@ -16,7 +16,7 @@ This wiki to intended to journal the technical aspects of the assignments and re
 - [Week 04: Docker](https://github.com/Skirmigle/SYS-265-System-Admin.-Network-Services-II-Tech-Journal/wiki/Week-4:-Docker)
 - [Week 05: Git & SSH ](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-5:-Git-&-SSH)
 - [Week 06: Automation with Ansible](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-6:-Automation-with-Ansible)
-- [Week 07: ]()
+- [Week 07: AD GPO SW](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-7:-AD-GPO---SW)
 - [Week 08: ]()
 - [Week 09: ]()
 - [Week 10: ]()
