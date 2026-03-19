@@ -17,7 +17,7 @@ This wiki to intended to journal the technical aspects of the assignments and re
 - [Week 05: Git & SSH ](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-5:-Git-&-SSH)
 - [Week 06: Automation with Ansible](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-6:-Automation-with-Ansible)
 - [Week 07: AD GPO SW](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-7:-AD-GPO---SW)
-- [Week 08: ]()
+- [Week 08: Spring Break](https://github.com/Skirmigle/SYS-265-Tech-Journal/wiki/Week-8:-Spring-Break)
 - [Week 09: ]()
 - [Week 10: ]()
 - [Week 11: ]()
